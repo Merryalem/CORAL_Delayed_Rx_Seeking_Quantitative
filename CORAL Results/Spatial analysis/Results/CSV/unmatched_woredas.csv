@@ -1,0 +1,50 @@
+source,zone_original,woreda_original,match_status,records
+patient_data,,,Missing zone and woreda,92
+retro_data,south omo,nyangatom,Unmatched woreda,50
+retro_data,konso,konso,Unmatched woreda,20
+Prospect_data,southomo,nyangatom,Unmatched woreda,9
+retro_data,south omo,malle,Unmatched woreda,9
+retro_data,konso,segen,Unmatched woreda,8
+Prospect_data,south omo,gnangatom,Unmatched woreda,7
+Prospect_data,south omo,demeka,Unmatched woreda,6
+Prospect_data,south omo,salamgo,Unmatched woreda,6
+Prospect_data,southomo,hamere,Unmatched woreda,6
+retro_data,south omo,dasenech,Unmatched woreda,5
+Prospect_data,south omo,benatsemaye,Unmatched woreda,4
+retro_data,konso,abaroba,Unmatched woreda,4
+Prospect_data,ari,bakadawla,Unmatched woreda,2
+Prospect_data,ari,wuba ari,Unmatched woreda,2
+Prospect_data,south omo,malle,Unmatched woreda,2
+Prospect_data,south omo,nyangatom,Unmatched woreda,2
+Prospect_data,south omo,turmi,Unmatched woreda,2
+Prospect_data,,,Missing zone and woreda,2
+retro_data,borena,teltele,Zone not in study reference,2
+retro_data,konso,unknown,Unmatched woreda,2
+Prospect_data,ale,welango,Zone not in study reference,1
+Prospect_data,ari,salamago,Unmatched woreda,1
+Prospect_data,ari,semen ari,Unmatched woreda,1
+Prospect_data,basketo,basketoliworeda,Zone not in study reference,1
+Prospect_data,gardula,gidole,Zone not in study reference,1
+Prospect_data,konso,abaroba,Unmatched woreda,1
+Prospect_data,konso,ale,Unmatched woreda,1
+Prospect_data,konso,fasha,Unmatched woreda,1
+Prospect_data,konso,karate zuria,Unmatched woreda,1
+Prospect_data,konso,kolem,Unmatched woreda,1
+Prospect_data,konso,koleme,Unmatched woreda,1
+Prospect_data,konso,kolmele,Unmatched woreda,1
+Prospect_data,salamgo,hana,Zone not in study reference,1
+Prospect_data,south,gnangatom,Zone not in study reference,1
+Prospect_data,south omo,dasenech,Unmatched woreda,1
+Prospect_data,south omo,dassnch,Unmatched woreda,1
+Prospect_data,south omo,hamere,Unmatched woreda,1
+Prospect_data,south omo,kangaten,Unmatched woreda,1
+Prospect_data,south omo,nyangatome,Unmatched woreda,1
+Prospect_data,southomo,bena themay,Unmatched woreda,1
+Prospect_data,southomo,salamgo,Unmatched woreda,1
+Prospect_data,yabelo,teletele,Zone not in study reference,1
+retro_data,konso,darogawe,Unmatched woreda,1
+retro_data,konso,doha,Unmatched woreda,1
+retro_data,konso,kaho,Unmatched woreda,1
+retro_data,konso,karat,Unmatched woreda,1
+retro_data,konso,taragame,Unmatched woreda,1
+retro_data,oromia,guji,Zone not in study reference,1

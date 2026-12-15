@@ -1,0 +1,4 @@
+analysis,total_patients,total_delayed,centre_longitude,centre_latitude,radius_km,n_inside,delayed_inside,RR,LLR,p_value,direction,significant
+Original unadjusted scan,490,338,36.070175,5.395973,6.425436864440503,40,37,1.3828903654485052,7.050688299998802,0.0295,High-delay,Yes
+Unadjusted scan: known years,489,337,36.070175,5.395973,6.425436864440503,40,37,1.3844166666666666,7.081557511577244,0.0263,High-delay,Yes
+Year-adjusted permutation scan,489,337,36.070175,5.395973,6.425436864440503,40,37,1.3844166666666666,7.081557511577244,0.2726,High-delay,No

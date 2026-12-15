@@ -1,0 +1,2 @@
+centre,centre_longitude,centre_latitude,radius_km,total_patients,total_delayed,n_inside,n_outside,delayed_inside,delayed_outside,expected_delayed_unadjusted,proportion_inside,proportion_outside,RR,LLR,p_value,direction,windows_tested,permutations,expected_delayed_year_adjusted,observed_expected_ratio,adjusted_direction,significant
+9,36.070175,5.395973,6.425436864440503,489,337,40,449,37,300,27.56646216768916,0.925,0.6681514476614699,1.3844166666666666,7.081557511577244,0.2726,High-delay,436,9999,31.03128705319045,1.192345001242734,High-delay,FALSE

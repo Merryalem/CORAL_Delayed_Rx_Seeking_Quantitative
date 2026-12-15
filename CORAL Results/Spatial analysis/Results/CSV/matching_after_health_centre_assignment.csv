@@ -1,0 +1,11 @@
+source,match_status_final,records,percentage
+Prospect_data,Matched after correction,50,49.02
+Prospect_data,Missing zone and woreda,2,1.96
+Prospect_data,Originally matched,30,29.41
+Prospect_data,Unmatched woreda,14,13.73
+Prospect_data,Zone not in study reference,6,5.88
+patient_data,Matched using health centre,92,100
+retro_data,Matched after correction,64,20.38
+retro_data,Originally matched,208,66.24
+retro_data,Unmatched woreda,39,12.42
+retro_data,Zone not in study reference,3,0.96

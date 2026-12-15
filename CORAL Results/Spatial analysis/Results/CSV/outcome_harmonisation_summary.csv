@@ -1,0 +1,4 @@
+source,total_patients,missing_outcomes,valid_outcomes,delayed_patients,non_delayed_patients
+Prospect_data,96,3,93,62,31
+patient_data,92,0,92,41,51
+retro_data,311,6,305,235,70

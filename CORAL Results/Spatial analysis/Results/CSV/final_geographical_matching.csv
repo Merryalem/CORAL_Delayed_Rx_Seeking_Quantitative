@@ -1,0 +1,10 @@
+source,match_status_final,records,percentage
+Prospect_data,Excluded,6,5.88
+Prospect_data,Matched after correction,50,49.02
+Prospect_data,Matched after manual correction,16,15.69
+Prospect_data,Originally matched,30,29.41
+patient_data,Matched using health centre,92,100
+retro_data,Excluded,3,0.96
+retro_data,Matched after correction,64,20.38
+retro_data,Matched after manual correction,39,12.42
+retro_data,Originally matched,208,66.24

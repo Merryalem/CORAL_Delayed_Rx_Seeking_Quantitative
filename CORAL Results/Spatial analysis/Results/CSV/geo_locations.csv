@@ -1,0 +1,292 @@
+source,zone,woreda,kebele,village,health_center,n
+retro_data,south omo,salamago,hana,,,37
+retro_data,south omo,salamago,bongozo,,,36
+retro_data,south omo,salamago,kela,,,18
+retro_data,south omo,hamer,turmi,,,9
+retro_data,south omo,salamago,kella,,,9
+retro_data,south omo,nyangatom,,,,8
+retro_data,south omo,salamago,maki,,,8
+patient_data,,,kangatin,kangatin,kangatin hc,6
+retro_data,south omo,salamago,,,,6
+Prospect_data,southomo,nyangatom,kangaten,,,5
+Prospect_data,south omo,gnangatom,kangaten,,,4
+retro_data,south omo,bena tsemay,alduba,,,4
+retro_data,south omo,hamer,besheda,,,4
+retro_data,south omo,salamago,bergale,,,4
+Prospect_data,konso,karatzuria,abaroba,,abaroba,3
+patient_data,,,alduba,alduba,alduba hc,3
+patient_data,,,angude,boriya,turmi hc,3
+patient_data,,,chare,naytamoja,kangatin hc,3
+patient_data,,,kakuta,napusmoni,kangatin hc,3
+patient_data,,,kolakeja,arimba,turmi hc,3
+retro_data,konso,abaroba,,,abaroba,3
+retro_data,konso,segen,,,abaroba,3
+retro_data,south omo,hamer,turmi,,turmi,3
+retro_data,south omo,malle,erbo,,,3
+retro_data,south omo,nyangatom,kangaten,,,3
+retro_data,south omo,nyangatom,kangatin,,,3
+retro_data,south omo,nyangatom,,,kangaten,3
+retro_data,south omo,salamago,hailweha,,,3
+retro_data,south omo,salamago,hana,,south omo zone,3
+Prospect_data,konso,karat zuria,abaroba,,abaroba,2
+Prospect_data,konso,karatzuria,buso,,abaroba,2
+Prospect_data,konso,kena,doha,,abaroba,2
+Prospect_data,konso,kena,kashale,,,2
+Prospect_data,south omo,benatsemaye,kako,,,2
+Prospect_data,southomo,hamere,turmi,,,2
+Prospect_data,southomo,nyangatom,kakuta,,,2
+Prospect_data,southomo,nyangatom,naita,,,2
+Prospect_data,,,,,,2
+patient_data,,,angude,kayna,turmi hc,2
+patient_data,,,angude,yetile,turmi hc,2
+patient_data,,,besheda,silbiya,assile hc,2
+patient_data,,,besheda,silbya,assile hc,2
+patient_data,,,gembela,tekerse,assile hc,2
+patient_data,,,kakuta,naturomoe,kangatin hc,2
+patient_data,,,kakuta,nawiapeta,kangatin hc,2
+patient_data,,,keyafer,kyafer,alduba hc,2
+patient_data,,,kopriay,napetaregay,kangatin hc,2
+patient_data,,,lorengkachew,charabola,kangatin hc,2
+patient_data,,,lorengkachew,lokulan,kangatin hc,2
+patient_data,,,minogelte,wasimo,assile hc,2
+patient_data,,,mrsha kuluma,atina,assile hc,2
+patient_data,,,nakeryaman,nakolognoy,kangatin hc,2
+retro_data,borena,teltele,,,,2
+retro_data,konso,konso,abaroba,,abaroba,2
+retro_data,konso,konso,abaroba,,karat zuria,2
+retro_data,konso,konso,jarso,,karat,2
+retro_data,konso,segen,,,,2
+retro_data,south omo,bena tsemay,kako,,,2
+retro_data,south omo,bena tsemay,,,,2
+retro_data,south omo,hamer,dimeka,,,2
+retro_data,south omo,hamer,gambella,,turmi,2
+retro_data,south omo,hamer,kola keja,,,2
+retro_data,south omo,hamer,zelekata,,,2
+retro_data,south omo,hamer,,,turmi,2
+retro_data,south omo,hamer,,,,2
+retro_data,south omo,malle,gongode,,,2
+retro_data,south omo,nyangatom,kakuta,,,2
+retro_data,south omo,nyangatom,kangaten,,kangaten,2
+retro_data,south omo,nyangatom,kangaten,,south omo zone,2
+retro_data,south omo,nyangatom,lorekachwe,,,2
+retro_data,south omo,salamago,geleb,,,2
+retro_data,south omo,salamago,kuchuru,,,2
+Prospect_data,ale,welango,digente,,,1
+Prospect_data,ari,bakadawla,baythimal,,,1
+Prospect_data,ari,bakadawla,giste,,,1
+Prospect_data,ari,salamago,gero,,,1
+Prospect_data,ari,semen ari,sefera,,,1
+Prospect_data,ari,south ari,balamere,,,1
+Prospect_data,ari,wuba ari,weleshare,,,1
+Prospect_data,ari,wuba ari,wulshere,,,1
+Prospect_data,basketo,basketoliworeda,ganchira,,,1
+Prospect_data,gardula,gidole,argoba,,arbaminch,1
+Prospect_data,konso,abaroba,nalya,,abaroba,1
+Prospect_data,konso,ale,karkarte,,,1
+Prospect_data,konso,fasha,doha,,abaroba,1
+Prospect_data,konso,karat zuria,abaroba,,,1
+Prospect_data,konso,karate zuria,bayede,,,1
+Prospect_data,konso,karatzuria,abaroba,,,1
+Prospect_data,konso,karatzuria,buso,,,1
+Prospect_data,konso,karatzuria,jarso robala,,,1
+Prospect_data,konso,karatzuria,teragame,,abaroba,1
+Prospect_data,konso,kena,doha,,,1
+Prospect_data,konso,kena,gesergio,,abaroba,1
+Prospect_data,konso,kena,gesergio,,ayeyta,1
+Prospect_data,konso,kena,geserjo,,abaroba,1
+Prospect_data,konso,kena,kashele,,abaroba,1
+Prospect_data,konso,kena,kashene,,,1
+Prospect_data,konso,kolem,terate,,kolem,1
+Prospect_data,konso,koleme,tebelenakuchele,,,1
+Prospect_data,konso,kolmele,kurbo,,masoya,1
+Prospect_data,salamgo,hana,tsesema,,,1
+Prospect_data,south,gnangatom,kangaten,,,1
+Prospect_data,south omo,benatsemay,sila,,,1
+Prospect_data,south omo,benatsemaye,mokucha,,,1
+Prospect_data,south omo,benatsemaye,woyto,,,1
+Prospect_data,south omo,dasenech,omorate,,omorate,1
+Prospect_data,south omo,dassnch,omorate,,omorate,1
+Prospect_data,south omo,demeka,angode,,turmi,1
+Prospect_data,south omo,demeka,argude,,,1
+Prospect_data,south omo,demeka,guinia,,,1
+Prospect_data,south omo,demeka,tseyama,,demeka,1
+Prospect_data,south omo,demeka,turme,,turmi,1
+Prospect_data,south omo,demeka,turmi,,turmi,1
+Prospect_data,south omo,gnangatom,kakuta,,,1
+Prospect_data,south omo,gnangatom,koutom,,,1
+Prospect_data,south omo,gnangatom,napsmuria,,,1
+Prospect_data,south omo,hamer,angude,,,1
+Prospect_data,south omo,hamer,beshada,,,1
+Prospect_data,south omo,hamer,gebela,,,1
+Prospect_data,south omo,hamer,minogilti,,,1
+Prospect_data,south omo,hamere,denebite,,,1
+Prospect_data,south omo,kangaten,lopusemerya,,,1
+Prospect_data,south omo,malle,erbo,,koyeba,1
+Prospect_data,south omo,malle,erbo,,,1
+Prospect_data,south omo,nyangatom,kangaten,,,1
+Prospect_data,south omo,nyangatom,lokorleme,,,1
+Prospect_data,south omo,nyangatome,kangatene,,,1
+Prospect_data,south omo,salamgo,arom,,,1
+Prospect_data,south omo,salamgo,dakuba,,,1
+Prospect_data,south omo,salamgo,gero,,,1
+Prospect_data,south omo,salamgo,hana,,,1
+Prospect_data,south omo,salamgo,kageda,,,1
+Prospect_data,south omo,salamgo,sesema,,,1
+Prospect_data,south omo,turmi,angude,,,1
+Prospect_data,south omo,turmi,genebela,,turmi,1
+Prospect_data,southomo,bena themay,shabarargemenda,,,1
+Prospect_data,southomo,benatsemay,alteargude,,,1
+Prospect_data,southomo,hamer,karaduse,,,1
+Prospect_data,southomo,hamere,angude,,turmi,1
+Prospect_data,southomo,hamere,dekakeja,,turim,1
+Prospect_data,southomo,hamere,kolakeja,,,1
+Prospect_data,southomo,hamere,turmi,,turmi,1
+Prospect_data,southomo,salamgo,shumute,,,1
+Prospect_data,yabelo,teletele,edota,,,1
+patient_data,,,angude,angude,turmi hc,1
+patient_data,,,angude,gadimba,turmi hc,1
+patient_data,,,angude,guard,turmi hc,1
+patient_data,,,arkisha,arkisha,assile hc,1
+patient_data,,,assile,anshela,assile hc,1
+patient_data,,,assile,lola,assile hc,1
+patient_data,,,assille,assille,assile hc,1
+patient_data,,,aypa,toro,kangatin hc,1
+patient_data,,,b/tsemay,golediya,alduba hc,1
+patient_data,,,baystimal,baytsimal,alduba hc,1
+patient_data,,,baytsimal,baytsimal,alduba hc,1
+patient_data,,,besheda,silba,assile hc,1
+patient_data,,,charie koorie,charie koprie,kangatin hc,1
+patient_data,,,dega keja alla,arkela,assile hc,1
+patient_data,,,denbayte,andiya,assile hc,1
+patient_data,,,denbayte,tilkw denbayte,assile hc,1
+patient_data,,,dimeka,dimeka,turmi hc,1
+patient_data,,,dimeksa,erya,assile hc,1
+patient_data,,,gembela,gumeza,turmi hc,1
+patient_data,,,gembela,tefolo,assile hc,1
+patient_data,,,gembela,tuniya,assile hc,1
+patient_data,,,genbela,tekerse,assile hc,1
+patient_data,,,genbela,tofolo,assile hc,1
+patient_data,,,gisema,gisema,alduba hc,1
+patient_data,,,golediya,golediya,alduba hc,1
+patient_data,,,kakuta,ebegno,kangatin hc,1
+patient_data,,,kakuta,nakoybok,kangatin hc,1
+patient_data,,,kakuta,nasak,kangatin hc,1
+patient_data,,,kangaten,darfur,kangatin hc,1
+patient_data,,,kara dus,kara,turmi hc,1
+patient_data,,,kayisa,kayisa,assile hc,1
+patient_data,,,kolakeja,lojra,turmi hc,1
+patient_data,,,kuchuru,cheleka,kangatin hc,1
+patient_data,,,lebere,nachukut,kangatin hc,1
+patient_data,,,leberre,kalata,kangatin hc,1
+patient_data,,,lorengkachew,nachepelkuwa,kangatin hc,1
+patient_data,,,luka,luka,alduba hc,1
+patient_data,,,m/kuloma,shra,assile hc,1
+patient_data,,,minogalty,wasimo,assile hc,1
+patient_data,,,salamago,hana,turmi hc,1
+patient_data,,,salamago,hana mursi,turmi hc,1
+patient_data,,,shenkora,lobey,kangatin hc,1
+patient_data,,,shenkora,woleso,kangatin hc,1
+retro_data,ari,wub ari,fai,,,1
+retro_data,ari,wub ari,zemer,,,1
+retro_data,konso,abaroba,,,karat zuria,1
+retro_data,konso,darogawe,,,karat zuria,1
+retro_data,konso,doha,,,abaroba,1
+retro_data,konso,kaho,,,abaroba,1
+retro_data,konso,karat,,,abaroba,1
+retro_data,konso,konso,arbaroba,,abaroba,1
+retro_data,konso,konso,birbirsa,,karat zuria,1
+retro_data,konso,konso,borkola,,,1
+retro_data,konso,konso,buso,,abaroba,1
+retro_data,konso,konso,jarso,,abaroba,1
+retro_data,konso,konso,jarso,,,1
+retro_data,konso,konso,karate,,abaroba,1
+retro_data,konso,konso,kashala,,,1
+retro_data,konso,konso,kolme,,karat zuria,1
+retro_data,konso,konso,kolme,,,1
+retro_data,konso,konso,segen,,karat primary hospital,1
+retro_data,konso,konso,segen,,konso,1
+retro_data,konso,konso,tebela,,konso,1
+retro_data,konso,konso,,,karat,1
+retro_data,konso,segen,koleme,,karat,1
+retro_data,konso,segen,,,karat,1
+retro_data,konso,segen,,,karat zuria,1
+retro_data,konso,taragame,,,abaroba,1
+retro_data,konso,unknown,,,arbaminch hospital,1
+retro_data,konso,unknown,,,karat primary hospital,1
+retro_data,oromia,guji,dama,,arbaminch hospital,1
+retro_data,south omo,bena tsemay,bergale,,,1
+retro_data,south omo,bena tsemay,berhyle,,,1
+retro_data,south omo,bena tsemay,bola,,,1
+retro_data,south omo,bena tsemay,duna,,,1
+retro_data,south omo,bena tsemay,gesma,,,1
+retro_data,south omo,bena tsemay,inchate,,,1
+retro_data,south omo,bena tsemay,keyafer,,south omo zone,1
+retro_data,south omo,bena tsemay,luka,,bena tsemay,1
+retro_data,south omo,bena tsemay,luka,,,1
+retro_data,south omo,bena tsemay,mekecha,,,1
+retro_data,south omo,bena tsemay,weyibo,,,1
+retro_data,south omo,dasenech,arikole,,,1
+retro_data,south omo,dasenech,bubua,,,1
+retro_data,south omo,dasenech,omorate,,,1
+retro_data,south omo,dasenech,omoreta,,,1
+retro_data,south omo,dasenech,omorte,,,1
+retro_data,south omo,hamer,angoda,,turmi,1
+retro_data,south omo,hamer,asile,,,1
+retro_data,south omo,hamer,bita gerifa,,turmi,1
+retro_data,south omo,hamer,bodo,,,1
+retro_data,south omo,hamer,dinta,,,1
+retro_data,south omo,hamer,dodiya,,,1
+retro_data,south omo,hamer,eria ambule,,,1
+retro_data,south omo,hamer,genebla,,south omo zone,1
+retro_data,south omo,hamer,lagakaja,,,1
+retro_data,south omo,hamer,lokuko,,,1
+retro_data,south omo,hamer,snebla,,hamer,1
+retro_data,south omo,hamer,turime,,,1
+retro_data,south omo,hamer,,,arbaminch hospital,1
+retro_data,south omo,malle,erbo,,yoflare,1
+retro_data,south omo,malle,gongoda,,koybe primary hospital,1
+retro_data,south omo,malle,gongoda,,,1
+retro_data,south omo,malle,gongode,,koybe,1
+retro_data,south omo,nyangatom,akash,,nyangatom,1
+retro_data,south omo,nyangatom,chare,,nyangatom,1
+retro_data,south omo,nyangatom,chare,,,1
+retro_data,south omo,nyangatom,chercher,,,1
+retro_data,south omo,nyangatom,hana,,,1
+retro_data,south omo,nyangatom,kajamaken,,,1
+retro_data,south omo,nyangatom,kajamakin,,kangaten,1
+retro_data,south omo,nyangatom,kajamakin,,nyangatom,1
+retro_data,south omo,nyangatom,kakuta,,kangaten,1
+retro_data,south omo,nyangatom,kangaten,,"omo medium clinic, jinka",1
+retro_data,south omo,nyangatom,lokomge,,south omo zone,1
+retro_data,south omo,nyangatom,lokomge,,,1
+retro_data,south omo,nyangatom,loreniccshw,,kangaten,1
+retro_data,south omo,nyangatom,loronkach,,kangaten,1
+retro_data,south omo,nyangatom,mahker,,,1
+retro_data,south omo,nyangatom,nakarema,,nyangatom,1
+retro_data,south omo,nyangatom,nakarema,,,1
+retro_data,south omo,nyangatom,nakeramne,,,1
+retro_data,south omo,nyangatom,nakma,,,1
+retro_data,south omo,nyangatom,natibir,,,1
+retro_data,south omo,nyangatom,natramoye,,,1
+retro_data,south omo,nyangatom,netikare,,nyangatom,1
+retro_data,south omo,nyangatom,shonkora,,turmi,1
+retro_data,south omo,nyangatom,,,befikir medium clinic,1
+retro_data,south omo,nyangatom,,,chare kopiria,1
+retro_data,south omo,salamago,alowa,,,1
+retro_data,south omo,salamago,bongozo,,hana,1
+retro_data,south omo,salamago,bongozo,,south omo zone,1
+retro_data,south omo,salamago,dakuba,,,1
+retro_data,south omo,salamago,dara,,,1
+retro_data,south omo,salamago,doromayizo,,,1
+retro_data,south omo,salamago,doromoyzo,,,1
+retro_data,south omo,salamago,geyo,,,1
+retro_data,south omo,salamago,grungrme,,,1
+retro_data,south omo,salamago,gunguma,,,1
+retro_data,south omo,salamago,hailuf,,,1
+retro_data,south omo,salamago,hawuha,,,1
+retro_data,south omo,salamago,haylewa,,hailewuha,1
+retro_data,south omo,salamago,kalel,,,1
+retro_data,south omo,salamago,karmizo,,,1
+retro_data,south omo,salamago,makie,,,1
+retro_data,south omo,salamago,sgur,,,1
+retro_data,south omo,salamago,snebla,,,1

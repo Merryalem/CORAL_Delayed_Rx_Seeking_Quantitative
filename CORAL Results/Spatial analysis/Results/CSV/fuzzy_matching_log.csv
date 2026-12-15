@@ -1,0 +1,3 @@
+adm3_pcode,official_woreda,kebele_key,total_patients,matched_kebele,matched_woreda,matched_pcode,reference_latitude,reference_longitude,spelling_similarity,matching_method,geographical_agreement
+ET080903,Karat town,karkarte,1,karate,Karat Zuria,ET080902,5.397484,37.479947,0.9416666666666667,Fuzzy spelling match,Approved alternative woreda
+ET081203,Hamer,dimeksa,1,dimeka,Hamer,ET081203,5.177679,36.541577,0.9714285714285714,Fuzzy spelling match,Same woreda

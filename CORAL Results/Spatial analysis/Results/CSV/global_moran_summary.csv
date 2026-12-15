@@ -1,0 +1,4 @@
+analysis,weights,moran_I,p_value,spatial_units,isolates,components,mean_neighbours,patients,delayed,proportion_delayed,permutations
+kebele_primary,4-nearest neighbours,0.055852483928374455,0.3762,35,0,1,5.0285714285714285,278,193,0.6942446043165468,9999
+kebele_strict,4-nearest neighbours,0.07414911674731,0.2908,31,0,1,5.354838709677419,227,159,0.7004405286343612,9999
+woreda,Queen contiguity,-0.31749509898927814,0.2038,16,0,1,2.875,490,338,0.689795918367347,9999

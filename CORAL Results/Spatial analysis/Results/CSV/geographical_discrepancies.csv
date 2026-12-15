@@ -1,0 +1,64 @@
+adm3_pcode,official_woreda,kebele_key,total_patients,location,latitude,longitude,reference_id,location_original,coordinate_pcode,coordinate_woreda,coordinate_zone,validation_status
+ET080902,Karat Zuria,abaroba,7,abaroba,5.267551,37.248028,63,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080902,Karat Zuria,abaroba,7,abaroba,5.266291,37.248114,64,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080902,Karat Zuria,abaroba,7,abaroba,5.268043,37.247524,65,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,abaroba,5,abaroba,5.267551,37.248028,63,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,abaroba,5,abaroba,5.266291,37.248114,64,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,abaroba,5,abaroba,5.268043,37.247524,65,abaroba,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,buso,1,buso,5.316468,37.420243,81,buso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,buso,1,buso,5.315013,37.421949,82,buso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,buso,1,buso,5.313661,37.418931,83,buso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,doha,1,doha,5.279559,37.300711,90,doha,ET080901,Kena,Konso,Woreda mismatch
+ET080903,Karat town,doha,1,doha,5.251876,37.293823,91,doha,ET080901,Kena,Konso,Woreda mismatch
+ET080903,Karat town,doha,1,doha,5.276102,37.287457,92,doha,ET080901,Kena,Konso,Woreda mismatch
+ET080903,Karat town,jarso,4,jarso,5.331033,37.462854,84,jarso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,jarso,4,jarso,5.307267,37.487135,85,jarso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,jarso,4,jarso,5.28145,37.502773,86,jarso,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,karate,1,karate,5.397484,37.479947,34,karate,ET080902,Karat Zuria,Konso,Woreda mismatch
+ET080903,Karat town,kolme,2,kolme,5.319238,37.256004,87,kolme,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,kolme,2,kolme,5.319712,37.257618,88,kolme,ET080905,Kolme,Konso,Woreda mismatch
+ET080903,Karat town,segen,2,segen,5.618159,37.599574,89,segen,,,,Outside study boundaries
+ET080904,Segen Zuria,kolme,1,kolme,5.319238,37.256004,87,kolme,ET080905,Kolme,Konso,Woreda mismatch
+ET080904,Segen Zuria,kolme,1,kolme,5.319712,37.257618,88,kolme,ET080905,Kolme,Konso,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.972065,36.478556,41,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.977568,36.490263,42,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.978939,36.480816,43,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.975891,36.49129,44,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.981016,36.483578,45,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081203,Hamer,turmi,18,turmi,4.981313,36.484697,46,turmi,ET081207,Turmi town,South Omo,Woreda mismatch
+ET081204,Malie,erbore,6,erbore,5.005611,36.836026,47,erbo,ET081203,Hamer,South Omo,Woreda mismatch
+ET081204,Malie,erbore,6,erbore,5.041211,36.831668,48,erbo,ET081203,Hamer,South Omo,Woreda mismatch
+ET081204,Malie,erbore,6,erbore,5.029321,36.821136,49,erbo,ET081203,Hamer,South Omo,Woreda mismatch
+ET081204,Malie,erbore,6,erbore,5.043919,36.812055,50,erbo,ET081203,Hamer,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.228402,36.126866,53,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.232682,36.119625,54,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.228946,36.140615,55,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.218219,36.122309,56,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.220568,36.119061,57,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.220167,36.143836,58,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.215444,36.142735,59,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.310221,36.134711,60,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.2969,36.073828,61,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,hana,1,hana,6.24171,36.213208,62,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081205,Nyngatom,kuchuru,1,kuchuru,5.310435,36.268186,19,kuchuru,ET081203,Hamer,South Omo,Woreda mismatch
+ET081206,Salamago,bongozo,37,bongozo,5.381608,36.126218,108,bongozo,ET081205,Nyngatom,South Omo,Woreda mismatch
+ET081206,Salamago,kela,26,kela,6.088836,37.039967,119,kela,,,,Outside study boundaries
+ET081206,Salamago,kuchuru,2,kuchuru,5.306163,36.146118,18,kuchuru,ET081205,Nyngatom,South Omo,Woreda mismatch
+ET081206,Salamago,kuchuru,2,kuchuru,5.310435,36.268186,19,kuchuru,ET081203,Hamer,South Omo,Woreda mismatch
+ET081206,Salamago,kuchuru,2,kuchuru,5.355938,36.105736,20,kuchuru,ET081205,Nyngatom,South Omo,Woreda mismatch
+ET081206,Salamago,kuchuru,2,kuchuru,5.3489,36.104073,21,kuchuru,ET081205,Nyngatom,South Omo,Woreda mismatch
+ET081207,Turmi town,angude,11,angude,4.954583,36.491178,1,angude,ET081203,Hamer,South Omo,Woreda mismatch
+ET081207,Turmi town,dimeka,1,dimeka,5.177679,36.541577,33,dimeka,ET081203,Hamer,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.228402,36.126866,53,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.232682,36.119625,54,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.228946,36.140615,55,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.218219,36.122309,56,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.220568,36.119061,57,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.220167,36.143836,58,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.215444,36.142735,59,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.310221,36.134711,60,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.2969,36.073828,61,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,hana,2,hana,6.24171,36.213208,62,hana,ET081206,Salamago,South Omo,Woreda mismatch
+ET081207,Turmi town,kolakeja,4,kolakeja,5.039469,36.305445,35,kolakeja,ET081203,Hamer,South Omo,Woreda mismatch
+ET081207,Turmi town,kolakeja,4,kolakeja,5.038569,36.243649,36,kolakeja,ET081203,Hamer,South Omo,Woreda mismatch
+ET081207,Turmi town,kolakeja,4,kolakeja,5.037941,36.34953,37,kolakeja,ET081203,Hamer,South Omo,Woreda mismatch

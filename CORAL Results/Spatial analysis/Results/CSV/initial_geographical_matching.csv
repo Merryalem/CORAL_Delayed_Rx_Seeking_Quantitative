@@ -1,0 +1,9 @@
+source,match_status,records,percentage
+Prospect_data,Matched,30,29.41
+Prospect_data,Missing zone and woreda,2,1.96
+Prospect_data,Unmatched woreda,64,62.75
+Prospect_data,Zone not in study reference,6,5.88
+patient_data,Missing zone and woreda,92,100
+retro_data,Matched,208,66.24
+retro_data,Unmatched woreda,103,32.8
+retro_data,Zone not in study reference,3,0.96

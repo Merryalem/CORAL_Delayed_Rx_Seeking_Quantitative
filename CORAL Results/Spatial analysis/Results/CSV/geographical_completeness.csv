@@ -1,0 +1,4 @@
+source,total_records,available_zone,available_woreda,available_kebele,available_village,available_health_center,missing_kebele,unique_kebeles,unique_villages,kebele_completeness
+Prospect_data,102,100,100,100,0,30,2,65,0,98.04
+patient_data,92,0,0,92,92,92,0,40,59,100
+retro_data,314,314,314,267,0,78,47,96,0,85.03

@@ -1,0 +1,159 @@
+adm3_pcode,official_woreda,kebele_key,total_patients,matched_kebele,matched_woreda,matched_pcode,reference_latitude,reference_longitude,spelling_similarity,matching_method,geographical_agreement
+ET080501,Baka Dawula,baythimal,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080501,Baka Dawula,giste,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080508,North Ari,sefera,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080511,South Ari,balamere,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080513,Wub Ari,fai,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080513,Wub Ari,weleshare,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080513,Wub Ari,wulshere,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080513,Wub Ari,zemer,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080901,Kena,doha,3,doha,Kena,ET080901,5.276102,37.287457,1,Direct or manual spelling match,Same woreda
+ET080901,Kena,gesergio,2,,,,,,0,Woreda - unresolved kebele,Woreda fallback
+ET080901,Kena,geserjo,1,,,,,,0,Woreda - unresolved kebele,Woreda fallback
+ET080901,Kena,kashale,2,,,,,,0.4285714285714285,Woreda - unresolved kebele,Woreda fallback
+ET080901,Kena,kashele,1,,,,,,0.4285714285714285,Woreda - unresolved kebele,Woreda fallback
+ET080901,Kena,kashene,1,,,,,,0.4285714285714285,Woreda - unresolved kebele,Woreda fallback
+ET080902,Karat Zuria,abaroba,7,abaroba,Kolme,ET080905,5.267551,37.248028,1,Direct or manual spelling match,Approved alternative woreda
+ET080902,Karat Zuria,bayede,1,,,,,,0.5555555555555555,Woreda - unresolved kebele,Woreda fallback
+ET080902,Karat Zuria,buso,3,buso,Karat Zuria,ET080902,5.316468,37.420243,1,Direct or manual spelling match,Same woreda
+ET080902,Karat Zuria,jarso robala,1,,,,,,0.8833333333333334,Woreda - unresolved kebele,Woreda fallback
+ET080902,Karat Zuria,teragame,1,,,,,,0.6388888888888888,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,abaroba,5,,,,,,0.6761904761904761,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,birbirsa,1,,,,,,0.5499999999999999,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,borkola,1,,,,,,0.6357142857142857,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,buso,1,buso,Karat Zuria,ET080902,5.316468,37.420243,1,Direct or manual spelling match,Approved alternative woreda
+ET080903,Karat town,doha,1,,,,,,0.4722222222222221,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,jarso,4,jarso,Karat Zuria,ET080902,5.307267,37.487135,1,Direct or manual spelling match,Approved alternative woreda
+ET080903,Karat town,karate,1,karate,Karat Zuria,ET080902,5.397484,37.479947,1,Direct or manual spelling match,Approved alternative woreda
+ET080903,Karat town,karkarte,1,karate,Karat Zuria,ET080902,5.397484,37.479947,0.9416666666666667,Fuzzy spelling match,Approved alternative woreda
+ET080903,Karat town,kashala,1,,,,,,0.7142857142857143,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,kolme,2,,,,,,0.62,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,kurbo,1,,,,,,0.6333333333333333,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,nalya,1,,,,,,0.5777777777777777,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,segen,2,,,,,,0.4555555555555555,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,tebela,1,,,,,,0.4722222222222221,Woreda - unresolved kebele,Woreda fallback
+ET080903,Karat town,,12,,,,,,,Woreda - missing kebele,Woreda fallback
+ET080904,Segen Zuria,kolme,1,,,,,,,Woreda - unresolved kebele,Woreda fallback
+ET080904,Segen Zuria,,7,,,,,,,Woreda - missing kebele,Woreda fallback
+ET080905,Kolme,tebelenakuchele,1,,,,,,0.4730158730158729,Woreda - unresolved kebele,Woreda fallback
+ET080905,Kolme,terate,1,,,,,,0.6944444444444443,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,alduba,6,alduba,Bena Tsemay,ET081201,5.382781,36.631432,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,alteargude,1,,,,,,0.6844444444444444,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,baystimal,1,,,,,,0.7136363636363636,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,baytsimal,1,,,,,,0.7636363636363636,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,bena_tsemay,1,bena_tsemay,Bena Tsemay,ET081201,5.223357,36.938229,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,bergale,1,,,,,,0.716017316017316,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,berhyle,1,,,,,,0.6536796536796536,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,bola,1,,,,,,0.611111111111111,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,duna,1,,,,,,0.75,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,gesma,1,,,,,,0.6925,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,gisema,1,,,,,,0.6625,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,golediya,1,golediya,Bena Tsemay,ET081201,5.680371,36.51432,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,inchate,1,,,,,,0.6450216450216449,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,kako,4,kako,Bena Tsemay,ET081201,5.657733,36.656797,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,keyafer,3,keyafer,Bena Tsemay,ET081201,5.525037,36.73272,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,luka,3,luka,Bena Tsemay,ET081201,5.460096,36.841436,1,Direct or manual spelling match,Same woreda
+ET081201,Bena Tsemay,mekecha,1,,,,,,0.5119047619047619,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,mokucha,1,,,,,,0.5396825396825397,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,shabarargemenda,1,,,,,,0.5666666666666667,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,sila,1,,,,,,0.611111111111111,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,weyibo,1,,,,,,0.5396825396825397,Woreda - unresolved kebele,Woreda fallback
+ET081201,Bena Tsemay,,2,,,,,,,Woreda - missing kebele,Woreda fallback
+ET081202,Dasenech /Kuraz,arikole,1,,,,,,0.5469576719576719,Woreda - unresolved kebele,Woreda fallback
+ET081202,Dasenech /Kuraz,bubua,1,,,,,,0.4933333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081202,Dasenech /Kuraz,omorate,5,omorate,Dasenech /Kuraz,ET081202,4.793506,36.052097,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,angude,5,angude,Hamer,ET081203,4.954583,36.491178,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,arkisha,1,,,,,,0.6468253968253969,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,assile,4,assile,Hamer,ET081203,4.841828,36.731499,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,besheda,10,besheda,Hamer,ET081203,5.126907,36.400593,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,bita gerifa,1,,,,,,0.6242424242424242,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,bodo,1,,,,,,0.611111111111111,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,dekakeja,1,dekakeja,Hamer,ET081203,5.010053,36.638153,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,denbayte,2,,,,,,0.7333333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,denebite,1,,,,,,0.6666666666666666,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,dimeka,2,dimeka,Hamer,ET081203,5.177679,36.541577,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,dimeksa,1,dimeka,Hamer,ET081203,5.177679,36.541577,0.9714285714285714,Fuzzy spelling match,Same woreda
+ET081203,Hamer,dinta,1,,,,,,0.76,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,dodiya,1,,,,,,0.7,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,eria ambule,1,,,,,,0.604040404040404,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,gambella,2,,,,,,0.6583333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,gebela,1,,,,,,0.6666666666666666,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,gembela,4,,,,,,0.6428571428571428,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,genbela,2,,,,,,0.6428571428571428,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,genebla,1,,,,,,0.6190476190476191,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,guinia,1,,,,,,0.5777777777777777,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,karaduse,1,,,,,,0.9027777777777778,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,kayisa,1,,,,,,0.7333333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,kolakeja,3,kolakeja,Hamer,ET081203,5.039469,36.305445,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,lagakaja,1,,,,,,0.6833333333333332,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,lokuko,1,,,,,,0.6388888888888888,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,minogelte,4,minogelte,Hamer,ET081203,4.708736,36.603642,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,mrsha_kuluma,3,mrsha_kuluma,Hamer,ET081203,4.873693,36.301696,1,Direct or manual spelling match,Same woreda
+ET081203,Hamer,snebla,1,,,,,,0.611111111111111,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,tseyama,1,,,,,,0.6057142857142856,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,turmi,18,turmi,Turmi town,ET081207,4.981016,36.483578,1,Direct or manual spelling match,Approved alternative woreda
+ET081203,Hamer,zelekata,2,,,,,,0.6833333333333332,Woreda - unresolved kebele,Woreda fallback
+ET081203,Hamer,,5,,,,,,,Woreda - missing kebele,Woreda fallback
+ET081204,Malie,erbore,6,,,,,,0.5396825396825397,Woreda - unresolved kebele,Woreda fallback
+ET081204,Malie,gongode,5,gongode,Malie,ET081204,5.762921,36.884658,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,akash,1,,,,,,0.6333333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,ayepa,1,ayepa,Nyngatom,ET081205,5.184651,36.156021,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,chercher,1,,,,,,0.6138888888888889,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,hana,1,hana,Salamago,ET081206,6.228402,36.126866,1,Direct or manual spelling match,Approved alternative woreda
+ET081205,Nyngatom,kajamakin,3,kajamakin,Nyngatom,ET081205,5.096616,35.985367,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,kakuta,16,kakuta,Nyngatom,ET081205,5.376983,35.768783,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,kangaten,30,kangaten,Nyngatom,ET081205,5.201747,36.066178,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,kopereya,8,kopereya,Nyngatom,ET081205,5.277296,36.050007,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,koutom,1,,,,,,0.7,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,kuchuru,1,kuchuru,Nyngatom,ET081205,5.3489,36.104073,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,lebere,2,,,,,,0.6583333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,lokomge,2,lokomge,Nyngatom,ET081205,5.273259,35.88444,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,lokorleme,1,lokorleme,Nyngatom,ET081205,5.364657,35.899812,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,lopusemerya,1,,,,,,0.7895021645021645,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,lorenkachawe,9,lorenkachawe,Nyngatom,ET081205,5.241879,36.110209,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,mahker,1,,,,,,0.7999999999999999,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,naita,1,,,,,,0.7103030303030302,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,nakarema,2,,,,,,0.7012121212121212,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,nakeramne,1,,,,,,0.6944444444444443,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,nakeryaman,2,,,,,,0.7083333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,nakma,1,,,,,,0.7103030303030302,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,napsmuria,1,,,,,,0.6747474747474747,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,natibir,1,,,,,,0.6536796536796536,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,natramoye,1,,,,,,0.8056758056758055,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,netikare,1,,,,,,0.6388888888888888,Woreda - unresolved kebele,Woreda fallback
+ET081205,Nyngatom,shenkora,3,shenkora,Nyngatom,ET081205,5.050051,36.098644,1,Direct or manual spelling match,Same woreda
+ET081205,Nyngatom,,13,,,,,,,Woreda - missing kebele,Woreda fallback
+ET081206,Salamago,alowa,1,,,,,,0.6925,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,arom,1,,,,,,0.7375,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,bergale,4,,,,,,0.6103174603174603,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,bongozo,37,bongozo,Salamago,ET081206,5.395973,36.070175,1,Direct or manual spelling match,Same woreda
+ET081206,Salamago,dakuba,2,,,,,,0.6944444444444443,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,dara,1,,,,,,0.6666666666666666,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,doromayizo,2,,,,,,0.6833333333333332,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,geleb,2,,,,,,0.5499999999999999,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,gero,2,,,,,,0.5833333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,geyo,1,,,,,,0.5833333333333333,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,grungrme,1,,,,,,0.5119047619047619,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,gunguma,1,,,,,,0.5396825396825397,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,hailweha,3,,,,,,0.6666666666666666,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,hana,40,hana,Salamago,ET081206,6.228402,36.126866,1,Direct or manual spelling match,Same woreda
+ET081206,Salamago,hawuha,1,,,,,,0.7999999999999999,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,haylewa,1,,,,,,0.7904761904761904,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,kageda,1,,,,,,0.8022222222222223,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,kalel,1,,,,,,0.7266666666666667,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,karmizo,1,,,,,,0.7375661375661375,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,kela,26,,,,,,0.6944444444444443,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,kuchuru,2,kuchuru,Nyngatom,ET081205,5.3489,36.104073,1,Direct or manual spelling match,Approved alternative woreda
+ET081206,Salamago,maki,9,maki,Salamago,ET081206,5.987218,36.340764,1,Direct or manual spelling match,Same woreda
+ET081206,Salamago,sesema,2,,,,,,0.6625,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,sgur,1,,,,,,0.625,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,shumute,1,,,,,,0.6095238095238095,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,snebla,1,,,,,,0.6749999999999999,Woreda - unresolved kebele,Woreda fallback
+ET081206,Salamago,,5,,,,,,,Woreda - missing kebele,Woreda fallback
+ET081207,Turmi town,angude,11,angude,Hamer,ET081203,4.954583,36.491178,1,Direct or manual spelling match,Approved alternative woreda
+ET081207,Turmi town,dimeka,1,dimeka,Hamer,ET081203,5.177679,36.541577,1,Direct or manual spelling match,Approved alternative woreda
+ET081207,Turmi town,gembela,1,,,,,,0.6428571428571428,Woreda - unresolved kebele,Woreda fallback
+ET081207,Turmi town,genebela,1,,,,,,0.6011904761904762,Woreda - unresolved kebele,Woreda fallback
+ET081207,Turmi town,hana,2,,,,,,0.7066666666666666,Woreda - unresolved kebele,Woreda fallback
+ET081207,Turmi town,kara dus,1,,,,,,0.8736111111111111,Woreda - unresolved kebele,Woreda fallback
+ET081207,Turmi town,kolakeja,4,kolakeja,Hamer,ET081203,5.039469,36.305445,1,Direct or manual spelling match,Approved alternative woreda

@@ -1,0 +1,15 @@
+parameter,value
+Study region,South Ethiopia
+Study zones,South Omo; Ari; Konso
+Projected CRS,32637
+Geographic CRS,4326
+Delay threshold,30
+Random seed,123
+Monte Carlo permutations,9999
+Significance level,0.05
+Primary k,4
+Sensitivity k,3; 6
+Maximum scan radius (km),50
+Minimum scan patients,5
+Maximum scan population fraction,0.5
+Plot resolution (DPI),600

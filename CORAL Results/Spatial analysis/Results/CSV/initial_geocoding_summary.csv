@@ -1,0 +1,5 @@
+validation_result,patients,percentage
+Geographical mismatch,95,19.39
+No GPS reference,125,25.51
+Valid kebele reference,226,46.12
+Woreda only,44,8.98
